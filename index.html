@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ishola Kolawole | Software Engineer</title>
+    <title>Ishola Kolawole | Software Engineer & Python Backend Developer</title>
+    <meta name="description" content="Ishola Kolawole is a software engineer specializing in Python backend development, FastAPI, REST APIs, databases, and AI-powered applications.">
+    <meta name="author" content="Ishola Kolawole">
+    <meta property="og:title" content="Ishola Kolawole | Software Engineer">
+    <meta property="og:description" content="Python backend and AI engineering portfolio of Ishola Kolawole.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -82,6 +88,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            text-decoration: none;
         }
 
         .nav-links {
@@ -124,6 +131,8 @@
             gap: 5px;
             cursor: pointer;
             padding: 5px;
+            border: 0;
+            background: transparent;
         }
 
         .hamburger span {
@@ -234,6 +243,13 @@
             animation: fadeInUp 0.8s ease-out 0.6s both;
         }
 
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
         .hero-cta {
             display: inline-flex;
             align-items: center;
@@ -252,6 +268,12 @@
         .hero-cta:hover {
             transform: translateY(-3px);
             box-shadow: 0 8px 40px rgba(139, 92, 246, 0.5);
+        }
+
+        .hero-cta.secondary {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            box-shadow: none;
         }
 
         .hero-cta svg {
@@ -614,6 +636,110 @@
             color: var(--accent-secondary);
         }
 
+        .project-card.featured {
+            border-color: rgba(139, 92, 246, 0.35);
+        }
+
+        .project-status,
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .project-status {
+            margin-bottom: 0.75rem;
+            padding: 0.3rem 0.75rem;
+            border: 1px solid rgba(34, 197, 94, 0.35);
+            border-radius: 50px;
+            background: rgba(34, 197, 94, 0.1);
+            color: #86efac;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .project-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1.25rem;
+        }
+
+        .project-link {
+            justify-content: center;
+            min-height: 42px;
+            padding: 0.65rem 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+
+        .project-link.primary {
+            border: 0;
+            background: var(--accent-gradient);
+        }
+
+        .project-link:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-primary);
+        }
+
+        .project-illustration {
+            position: relative;
+            width: 82%;
+            height: 68%;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 14px;
+            background:
+                linear-gradient(135deg, rgba(139, 92, 246, 0.3), transparent 60%),
+                rgba(10, 10, 15, 0.75);
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+        }
+
+        .project-illustration::before {
+            content: '';
+            position: absolute;
+            top: 12%;
+            left: 8%;
+            width: 84%;
+            height: 8%;
+            border-radius: 8px;
+            background: var(--accent-gradient);
+            opacity: 0.9;
+        }
+
+        .project-illustration::after {
+            content: '';
+            position: absolute;
+            left: 8%;
+            bottom: 10%;
+            width: 84%;
+            height: 58%;
+            border-radius: 8px;
+            background: repeating-linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.12) 0,
+                rgba(255, 255, 255, 0.12) 8%,
+                transparent 8%,
+                transparent 18%
+            );
+        }
+
+        .other-projects {
+            margin-top: 3rem;
+        }
+
+        .other-projects-title {
+            margin-bottom: 1.25rem;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.35rem;
+        }
+
         /* ============================================
            CERTIFICATIONS SECTION
            ============================================ */
@@ -719,7 +845,13 @@
         .contact-subtitle {
             color: var(--text-secondary);
             font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-location {
+            color: var(--accent-secondary);
             margin-bottom: 3rem;
+            font-weight: 600;
         }
 
         .contact-links {
@@ -843,6 +975,34 @@
             transform: translateY(0);
         }
 
+        :focus-visible {
+            outline: 3px solid var(--accent-secondary);
+            outline-offset: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            #particles-canvas {
+                display: none;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
         /* ============================================
            RESPONSIVE DESIGN
            ============================================ */
@@ -935,7 +1095,7 @@
          ============================================ -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-logo">KOLDEV</div>
+            <a class="nav-logo" href="#home" aria-label="Ishola Kolawole portfolio home">KOLDEV</a>
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -944,11 +1104,11 @@
                 <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="hamburger" id="hamburger">
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -960,14 +1120,13 @@
         <div class="hero-content">
             <div class="hero-badge">Available for opportunities</div>
             <h1 class="hero-name">Hi, I'm <span>Ishola Kolawole</span></h1>
-            <p class="hero-title">Software Engineer | Full-Stack & Mobile Developer</p>
-            <p class="hero-tagline">I build web and mobile applications that solve real problems. From e-commerce platforms to fitness apps, I love turning ideas into working products.</p>
-            <a href="#projects" class="hero-cta">
-                View My Work
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M5 12h14M12 5l7 7-7 7"/>
-                </svg>
-            </a>
+            <p class="hero-title">Software Engineer | Python Backend Developer | AI Engineer</p>
+            <p class="hero-tagline">I build backend systems and AI-powered applications that solve real-world problems. My work focuses on Python, FastAPI, REST APIs, database design, and integrating AI into practical software products.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="hero-cta">View My Projects</a>
+                <a href="https://github.com/kellishbond" class="hero-cta secondary" target="_blank" rel="noopener noreferrer">View GitHub</a>
+                <a href="Ishola-Kolawole-CV.html" class="hero-cta secondary" download>Download CV</a>
+            </div>
         </div>
         <div class="scroll-indicator">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -994,21 +1153,22 @@
                     </div>
                 </div>
                 <div class="about-text reveal">
-                    <p>I'm a passionate software engineer based in Nigeria, dedicated to building web and mobile applications that solve real-world problems. My journey in tech has been driven by a relentless curiosity and a desire to create meaningful digital experiences.</p>
-                    <p>From e-commerce platforms to fitness tracking apps, I've worked on diverse projects that have honed my skills across the full development stack. I believe in writing clean, maintainable code and creating intuitive user interfaces that people love to use.</p>
-                    <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community. I'm always excited to take on new challenges and collaborate on innovative projects.</p>
+                    <p>I'm a Computer Science graduate and software engineer based in Nigeria, passionate about building practical software solutions and continuously improving my engineering skills.</p>
+                    <p>My recent work focuses on Python backend development, REST API design, database integration, and AI-powered applications. I've built projects involving background job processing, website monitoring, URL shortening, and AI-assisted customer support workflows.</p>
+                    <p>I enjoy understanding how systems work beyond the user interface — from designing APIs and managing databases to implementing retries, error handling, automated testing, and integrating large language models.</p>
+                    <p>I also have experience with React, React Native, JavaScript, and UI/UX design, which allows me to work across both frontend and backend development. I'm always learning, building, and looking for opportunities to contribute to meaningful software projects.</p>
                     <div class="about-stats">
                         <div class="stat-item">
                             <div class="stat-number">3+</div>
-                            <div class="stat-label">Years Experience</div>
+                            <div class="stat-label">Backend Projects</div>
                         </div>
                         <div class="stat-item">
-                            <div class="stat-number">15+</div>
-                            <div class="stat-label">Certifications</div>
+                            <div class="stat-number">1+</div>
+                            <div class="stat-label">AI-Powered Application</div>
                         </div>
                         <div class="stat-item">
-                            <div class="stat-number">10+</div>
-                            <div class="stat-label">Projects Built</div>
+                            <div class="stat-number">BSc</div>
+                            <div class="stat-label">Computer Science</div>
                         </div>
                     </div>
                 </div>
@@ -1027,14 +1187,31 @@
                 <p class="section-subtitle">A diverse toolkit for building modern applications</p>
             </div>
             <div class="skills-grid">
+                <!-- Backend Skills -->
+                <div class="skill-category reveal">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            </svg>
+                        </div>
+                        <h3 class="skill-category-title">Backend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+
                 <!-- Frontend Skills -->
                 <div class="skill-category reveal">
                     <div class="skill-category-header">
                         <div class="skill-category-icon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
-                                <line x1="8" y1="21" x2="16" y2="21"/>
-                                <line x1="12" y1="17" x2="12" y2="21"/>
                             </svg>
                         </div>
                         <h3 class="skill-category-title">Frontend</h3>
@@ -1042,34 +1219,12 @@
                     <div class="skill-tags">
                         <span class="skill-tag">React</span>
                         <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">JavaScript</span>
                         <span class="skill-tag">HTML5</span>
                         <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">JavaScript</span>
                         <span class="skill-tag">Tailwind CSS</span>
                         <span class="skill-tag">Vite</span>
-                    </div>
-                </div>
-
-                <!-- Backend Skills -->
-                <div class="skill-category reveal">
-                    <div class="skill-category-header">
-                        <div class="skill-category-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                                <line x1="12" y1="22.08" x2="12" y2="12"/>
-                            </svg>
-                        </div>
-                        <h3 class="skill-category-title">Backend</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">Express.js</span>
-                        <span class="skill-tag">REST APIs</span>
-                        <span class="skill-tag">JWT Authentication</span>
-                        <span class="skill-tag">Django</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Flask</span>
                     </div>
                 </div>
 
@@ -1086,31 +1241,71 @@
                         <h3 class="skill-category-title">Database</h3>
                     </div>
                     <div class="skill-tags">
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">SQLite</span>
                         <span class="skill-tag">MongoDB</span>
                         <span class="skill-tag">Firebase</span>
-                        <span class="skill-tag">Firestore</span>
-                        <span class="skill-tag">SQL</span>
                     </div>
                 </div>
 
-                <!-- Tools & Others -->
+                <!-- AI Engineering -->
                 <div class="skill-category reveal">
                     <div class="skill-category-header">
                         <div class="skill-category-icon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                    <path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>
                             </svg>
                         </div>
-                        <h3 class="skill-category-title">Tools & Others</h3>
+                            <h3 class="skill-category-title">AI Engineering</h3>
                     </div>
                     <div class="skill-tags">
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">GitHub</span>
-                        <span class="skill-tag">Figma</span>
-                        <span class="skill-tag">Firebase Console</span>
-                        <span class="skill-tag">UX/UI Design</span>
-                        <span class="skill-tag">Social Media Management</span>
-                        <span class="skill-tag">Digital Marketing</span>
+                            <span class="skill-tag">LLM API Integration</span>
+                            <span class="skill-tag">Prompt Engineering</span>
+                            <span class="skill-tag">Structured AI Outputs</span>
+                            <span class="skill-tag">AI-Assisted Workflows</span>
+                        </div>
+                </div>
+
+                <!-- Engineering Tools -->
+                <div class="skill-category reveal">
+                        <div class="skill-category-header">
+                            <div class="skill-category-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                                </svg>
+                            </div>
+                            <h3 class="skill-category-title">Engineering Tools</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">Pytest</span>
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Linux</span>
+                            <span class="skill-tag">Figma</span>
+                        </div>
+                </div>
+
+                <!-- Backend Concepts -->
+                <div class="skill-category reveal">
+                        <div class="skill-category-header">
+                            <div class="skill-category-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="9"/>
+                                    <path d="M12 7v5l3 2"/>
+                                </svg>
+                            </div>
+                            <h3 class="skill-category-title">Backend Concepts</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">API Testing</span>
+                            <span class="skill-tag">Background Jobs</span>
+                            <span class="skill-tag">Retry Mechanisms</span>
+                            <span class="skill-tag">Exponential Backoff</span>
+                            <span class="skill-tag">Rate Limiting</span>
+                            <span class="skill-tag">Circuit Breakers</span>
+                            <span class="skill-tag">Database Integration</span>
                     </div>
                 </div>
             </div>
@@ -1125,65 +1320,119 @@
             <div class="section-header reveal">
                 <span class="section-label">Portfolio</span>
                 <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">Some of my recent work that I'm proud of</p>
+                <p class="section-subtitle">Backend systems and AI-powered applications built to solve practical problems</p>
             </div>
             <div class="projects-grid">
-                <!-- Project 1: Kolfit -->
-                <div class="project-card reveal">
+                <article class="project-card featured reveal">
                     <div class="project-image">
-                        <div class="project-image-icon">💪</div>
-                        <div class="project-image-overlay">
-                            <a href="#" class="project-view-btn">View Project</a>
-                        </div>
+                        <div class="project-illustration" role="img" aria-label="Abstract KolDesk AI application interface illustration"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Kolfit</h3>
-                        <p class="project-description">A mobile fitness app built with React Native and Firebase. Features workout logging, progress tracking, and a clean dark UI with an electric green accent. Designed end-to-end in Figma.</p>
+                        <span class="project-status">Deployed</span>
+                        <h3 class="project-title">KolDesk AI</h3>
+                        <p class="project-description">An AI-powered customer support ticket management system that analyzes complaints, classifies priority and sentiment, generates suggested responses, and flags potentially risky tickets for human review. AI recommendations are separate from human approval decisions; the system does not automatically send customer emails.</p>
                         <div class="project-stack">
-                            <span class="project-stack-tag">React Native</span>
-                            <span class="project-stack-tag">Firebase</span>
-                            <span class="project-stack-tag">Figma</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: UrbanPick -->
-                <div class="project-card reveal">
-                    <div class="project-image">
-                        <div class="project-image-icon">🛍️</div>
-                        <div class="project-image-overlay">
-                            <a href="#" class="project-view-btn">View Project</a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 class="project-title">UrbanPick</h3>
-                        <p class="project-description">A full-stack e-commerce platform for a clothing brand serving adults and kids. Built with Node.js, Express, and MongoDB. Includes product listings, cart functionality, and order management.</p>
-                        <div class="project-stack">
-                            <span class="project-stack-tag">Node.js</span>
-                            <span class="project-stack-tag">Express</span>
-                            <span class="project-stack-tag">MongoDB</span>
+                            <span class="project-stack-tag">Python</span>
+                            <span class="project-stack-tag">FastAPI</span>
                             <span class="project-stack-tag">React</span>
+                            <span class="project-stack-tag">TypeScript</span>
+                            <span class="project-stack-tag">PostgreSQL</span>
+                            <span class="project-stack-tag">Groq API</span>
+                            <span class="project-stack-tag">Pytest</span>
+                        </div>
+                        <div class="project-actions">
+                            <a class="project-link primary" href="https://kol-desk-ai.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open the KolDesk AI live application">Live Demo</a>
+                            <a class="project-link" href="https://github.com/kellishbond/KolDesk-AI" target="_blank" rel="noopener noreferrer" aria-label="View the KolDesk AI GitHub repository">GitHub Repository</a>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 3: Abrahamiish Cakes -->
-                <div class="project-card reveal">
+                <article class="project-card reveal">
                     <div class="project-image">
-                        <div class="project-image-icon">🎂</div>
-                        <div class="project-image-overlay">
-                            <a href="#" class="project-view-btn">View Project</a>
-                        </div>
+                        <div class="project-illustration" role="img" aria-label="Abstract background job queue interface illustration"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Abrahamiish Cakes</h3>
-                        <p class="project-description">A React Native e-commerce mobile app for a cake business. Features a customer-facing shop and an admin dashboard, powered by Firebase Firestore. Uses a warm bakery-themed UI.</p>
+                        <h3 class="project-title">Mini Background Job Queue</h3>
+                        <p class="project-description">A Python backend project exploring background task processing, job statuses, retry handling, idempotency, and dead-letter handling.</p>
                         <div class="project-stack">
-                            <span class="project-stack-tag">React Native</span>
-                            <span class="project-stack-tag">Firebase</span>
-                            <span class="project-stack-tag">Firestore</span>
+                            <span class="project-stack-tag">Python</span>
+                            <span class="project-stack-tag">FastAPI</span>
+                            <span class="project-stack-tag">SQLite</span>
+                        </div>
+                        <div class="project-actions">
+                            <a class="project-link" href="https://github.com/kellishbond/Mini-Background-Job-Queue" target="_blank" rel="noopener noreferrer" aria-label="View the Mini Background Job Queue GitHub repository">GitHub Repository</a>
                         </div>
                     </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-illustration" role="img" aria-label="Abstract website monitoring dashboard illustration"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">KolUptime Buddy</h3>
+                        <p class="project-description">A website monitoring application that checks endpoint availability and response times, using retry mechanisms, exponential backoff, and circuit breaker patterns to handle repeated failures.</p>
+                        <div class="project-stack">
+                            <span class="project-stack-tag">Python</span>
+                            <span class="project-stack-tag">HTTPX</span>
+                            <span class="project-stack-tag">SQLite</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-illustration" role="img" aria-label="Abstract URL shortening API interface illustration"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">KolLinkSnap</h3>
+                        <p class="project-description">A URL shortening API that generates unique short codes, redirects users to original URLs, tracks link clicks, and provides link statistics.</p>
+                        <div class="project-stack">
+                            <span class="project-stack-tag">Python</span>
+                            <span class="project-stack-tag">FastAPI</span>
+                            <span class="project-stack-tag">SQLite</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="other-projects">
+                <h3 class="other-projects-title">Other Projects</h3>
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-content">
+                            <h3 class="project-title">Kolfit</h3>
+                            <p class="project-description">A mobile fitness app built with React Native and Firebase, with workout logging, progress tracking, and an end-to-end UI designed in Figma.</p>
+                            <div class="project-stack">
+                                <span class="project-stack-tag">React Native</span>
+                                <span class="project-stack-tag">Firebase</span>
+                                <span class="project-stack-tag">Figma</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-content">
+                            <h3 class="project-title">UrbanPick</h3>
+                            <p class="project-description">A full-stack e-commerce platform for clothing, built with Node.js, Express, MongoDB, and React.</p>
+                            <div class="project-stack">
+                                <span class="project-stack-tag">Node.js</span>
+                                <span class="project-stack-tag">Express</span>
+                                <span class="project-stack-tag">MongoDB</span>
+                                <span class="project-stack-tag">React</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-content">
+                            <h3 class="project-title">Abrahamiish Cakes</h3>
+                            <p class="project-description">A React Native e-commerce mobile app for a cake business, with a customer shop and admin dashboard powered by Firebase Firestore.</p>
+                            <div class="project-stack">
+                                <span class="project-stack-tag">React Native</span>
+                                <span class="project-stack-tag">Firebase</span>
+                                <span class="project-stack-tag">Firestore</span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
@@ -1362,8 +1611,9 @@
     <section class="contact" id="contact">
         <div class="container">
             <div class="contact-content reveal">
-                <h2 class="contact-title">Let's Work Together</h2>
-                <p class="contact-subtitle">Have a project in mind? I'd love to hear about it. Let's create something amazing together.</p>
+                <h2 class="contact-title">Let's Connect</h2>
+                <p class="contact-subtitle">Interested in backend engineering, AI applications, or software collaboration? I am open to discussing relevant opportunities.</p>
+                <p class="contact-location">Port Harcourt, Nigeria</p>
                 <div class="contact-links">
                     <a href="mailto:kellishbond@gmail.com" class="contact-link">
                         <div class="contact-link-icon">
@@ -1377,7 +1627,7 @@
                             <div class="contact-link-value">kellishbond@gmail.com</div>
                         </div>
                     </a>
-                    <a href="https://github.com/kellishbond" target="_blank" class="contact-link">
+                    <a href="https://github.com/kellishbond" target="_blank" rel="noopener noreferrer" class="contact-link">
                         <div class="contact-link-icon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
@@ -1388,7 +1638,7 @@
                             <div class="contact-link-value">@kellishbond</div>
                         </div>
                     </a>
-                    <a href="https://www.linkedin.com/in/ishola-kolawole-8557a4275/" target="_blank" class="contact-link">
+                    <a href="https://www.linkedin.com/in/ishola-kolawole-8557a4275/" target="_blank" rel="noopener noreferrer" class="contact-link">
                         <div class="contact-link-icon">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
@@ -1411,7 +1661,7 @@
          ============================================ -->
     <footer class="footer">
         <p class="footer-text">
-            Built with <span class="footer-heart">❤️</span> by Ishola Kolawole &copy; 2025
+            Built by Ishola Kolawole &copy; <span id="current-year">2026</span>
         </p>
     </footer>
 
@@ -1525,6 +1775,11 @@
             initParticles();
         });
 
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            isActive = false;
+            cancelAnimationFrame(animationId);
+        }
+
         // Pause animation when tab is hidden
         document.addEventListener('visibilitychange', () => {
             isActive = document.visibilityState === 'visible';
@@ -1556,6 +1811,9 @@
         hamburger.addEventListener('click', () => {
             hamburger.classList.toggle('active');
             navLinks.classList.toggle('active');
+            const isOpen = hamburger.classList.contains('active');
+            hamburger.setAttribute('aria-expanded', String(isOpen));
+            hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
         });
 
         // Close menu when clicking a link
@@ -1563,6 +1821,8 @@
             link.addEventListener('click', () => {
                 hamburger.classList.remove('active');
                 navLinks.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+                hamburger.setAttribute('aria-label', 'Open navigation menu');
             });
         });
 
@@ -1625,6 +1885,8 @@
                 }
             });
         });
+
+        document.getElementById('current-year').textContent = new Date().getFullYear();
     </script>
 </body>
 </html>
